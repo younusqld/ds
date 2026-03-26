@@ -1,0 +1,23 @@
+# Node
+frontend/node_modules/
+frontend/.vite-temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Keep these (needed to run without build step):
+# frontend/dist/    → built React app (committed intentionally)
+# backend/models/   → trained ML models (committed intentionally)

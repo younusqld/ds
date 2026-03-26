@@ -1,0 +1,312 @@
+{
+  "Logistic Regression": [
+    {
+      "feature": "contract",
+      "importance": 55.12
+    },
+    {
+      "feature": "online_security",
+      "importance": 6.65
+    },
+    {
+      "feature": "internet_service",
+      "importance": 5.83
+    },
+    {
+      "feature": "tech_support",
+      "importance": 5.26
+    },
+    {
+      "feature": "total_charges",
+      "importance": 4.37
+    },
+    {
+      "feature": "paperless_billing",
+      "importance": 3.91
+    },
+    {
+      "feature": "tenure",
+      "importance": 3.87
+    },
+    {
+      "feature": "gender",
+      "importance": 3.22
+    },
+    {
+      "feature": "payment_method",
+      "importance": 2.67
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 2.65
+    },
+    {
+      "feature": "dependents",
+      "importance": 1.96
+    },
+    {
+      "feature": "partner",
+      "importance": 1.81
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 1.47
+    },
+    {
+      "feature": "multiple_lines",
+      "importance": 1.2
+    },
+    {
+      "feature": "phone_service",
+      "importance": 0.02
+    }
+  ],
+  "Random Forest": [
+    {
+      "feature": "monthly_charges",
+      "importance": 17.26
+    },
+    {
+      "feature": "total_charges",
+      "importance": 17.23
+    },
+    {
+      "feature": "contract",
+      "importance": 15.94
+    },
+    {
+      "feature": "tenure",
+      "importance": 13.53
+    },
+    {
+      "feature": "payment_method",
+      "importance": 5.63
+    },
+    {
+      "feature": "tech_support",
+      "importance": 4.18
+    },
+    {
+      "feature": "online_security",
+      "importance": 4.1
+    },
+    {
+      "feature": "internet_service",
+      "importance": 3.96
+    },
+    {
+      "feature": "multiple_lines",
+      "importance": 3.9
+    },
+    {
+      "feature": "partner",
+      "importance": 2.85
+    },
+    {
+      "feature": "gender",
+      "importance": 2.67
+    },
+    {
+      "feature": "dependents",
+      "importance": 2.66
+    },
+    {
+      "feature": "paperless_billing",
+      "importance": 2.55
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 1.96
+    },
+    {
+      "feature": "phone_service",
+      "importance": 1.57
+    }
+  ],
+  "XGBoost": [
+    {
+      "feature": "contract",
+      "importance": 60.92
+    },
+    {
+      "feature": "phone_service",
+      "importance": 3.89
+    },
+    {
+      "feature": "internet_service",
+      "importance": 3.82
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 3.03
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 2.96
+    },
+    {
+      "feature": "tenure",
+      "importance": 2.86
+    },
+    {
+      "feature": "total_charges",
+      "importance": 2.78
+    },
+    {
+      "feature": "multiple_lines",
+      "importance": 2.77
+    },
+    {
+      "feature": "payment_method",
+      "importance": 2.76
+    },
+    {
+      "feature": "gender",
+      "importance": 2.66
+    },
+    {
+      "feature": "paperless_billing",
+      "importance": 2.59
+    },
+    {
+      "feature": "dependents",
+      "importance": 2.53
+    },
+    {
+      "feature": "tech_support",
+      "importance": 2.32
+    },
+    {
+      "feature": "online_security",
+      "importance": 2.3
+    },
+    {
+      "feature": "partner",
+      "importance": 1.8
+    }
+  ],
+  "SVM": [
+    {
+      "feature": "tenure",
+      "importance": 6.67
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 6.67
+    },
+    {
+      "feature": "total_charges",
+      "importance": 6.67
+    },
+    {
+      "feature": "contract",
+      "importance": 6.67
+    },
+    {
+      "feature": "internet_service",
+      "importance": 6.67
+    },
+    {
+      "feature": "payment_method",
+      "importance": 6.67
+    },
+    {
+      "feature": "tech_support",
+      "importance": 6.67
+    },
+    {
+      "feature": "online_security",
+      "importance": 6.67
+    },
+    {
+      "feature": "paperless_billing",
+      "importance": 6.67
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 6.67
+    },
+    {
+      "feature": "gender",
+      "importance": 6.67
+    },
+    {
+      "feature": "partner",
+      "importance": 6.67
+    },
+    {
+      "feature": "dependents",
+      "importance": 6.67
+    },
+    {
+      "feature": "phone_service",
+      "importance": 6.67
+    },
+    {
+      "feature": "multiple_lines",
+      "importance": 6.67
+    }
+  ],
+  "Neural Network": [
+    {
+      "feature": "tenure",
+      "importance": 6.67
+    },
+    {
+      "feature": "monthly_charges",
+      "importance": 6.67
+    },
+    {
+      "feature": "total_charges",
+      "importance": 6.67
+    },
+    {
+      "feature": "contract",
+      "importance": 6.67
+    },
+    {
+      "feature": "internet_service",
+      "importance": 6.67
+    },
+    {
+      "feature": "payment_method",
+      "importance": 6.67
+    },
+    {
+      "feature": "tech_support",
+      "importance": 6.67
+    },
+    {
+      "feature": "online_security",
+      "importance": 6.67
+    },
+    {
+      "feature": "paperless_billing",
+      "importance": 6.67
+    },
+    {
+      "feature": "senior_citizen",
+      "importance": 6.67
+    },
+    {
+      "feature": "gender",
+      "importance": 6.67
+    },
+    {
+      "feature": "partner",
+      "importance": 6.67
+    },
+    {
+      "feature": "dependents",
+      "importance": 6.67
+    },
+    {
+      "feature": "phone_service",
+      "importance": 6.67
+    },
+    {
+      "feature": "multiple_lines",
+      "importance": 6.67
+    }
+  ]
+}

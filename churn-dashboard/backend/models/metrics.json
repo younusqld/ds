@@ -1,0 +1,32 @@
+{
+  "Logistic Regression": {
+    "accuracy": 69.42,
+    "precision": 58.81,
+    "recall": 52.18,
+    "f1": 55.3
+  },
+  "Random Forest": {
+    "accuracy": 67.75,
+    "precision": 56.42,
+    "recall": 48.51,
+    "f1": 52.16
+  },
+  "XGBoost": {
+    "accuracy": 69.42,
+    "precision": 58.46,
+    "recall": 54.02,
+    "f1": 56.15
+  },
+  "SVM": {
+    "accuracy": 69.42,
+    "precision": 57.59,
+    "recall": 59.31,
+    "f1": 58.44
+  },
+  "Neural Network": {
+    "accuracy": 64.42,
+    "precision": 57.14,
+    "recall": 7.36,
+    "f1": 13.03
+  }
+}
