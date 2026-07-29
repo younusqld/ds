@@ -27,11 +27,7 @@ cd backend
 python app.py
 ```
 
-### 3. Open in browser
 
-➜ **http://localhost:5001**
-
-That's it. No npm, no Vite, no second terminal needed.
 
 ---
 
